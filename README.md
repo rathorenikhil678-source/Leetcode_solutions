@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0229-majority-element-ii](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1390-four-divisors](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1390-four-divisors) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0042-trapping-rain-water) |
 | [0045-jump-game-ii](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0045-jump-game-ii) |
+| [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 ## Stack
 |  |
@@ -81,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
+| [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
 ## Math
 |  |
 | ------- |
@@ -143,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0102-binary-tree-level-order-traversal) |
 | [0200-number-of-islands](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Binary Search Tree
