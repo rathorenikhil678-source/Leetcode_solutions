@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
 | [0560-subarray-sum-equals-k](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0560-subarray-sum-equals-k) |
+| [1020-number-of-enclaves](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1020-number-of-enclaves) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1390-four-divisors](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1390-four-divisors) |
 ## Two Pointers
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
+| [1020-number-of-enclaves](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1020-number-of-enclaves) |
 ## Math
 |  |
 | ------- |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0257-binary-tree-paths) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1020-number-of-enclaves](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1020-number-of-enclaves) |
 ## Binary Tree
 |  |
 | ------- |
@@ -149,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0542-01-matrix) |
 | [0662-maximum-width-of-binary-tree](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0662-maximum-width-of-binary-tree) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0783-minimum-distance-between-bst-nodes) |
+| [1020-number-of-enclaves](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1020-number-of-enclaves) |
 ## Binary Search Tree
 |  |
 | ------- |
@@ -177,4 +181,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/0200-number-of-islands) |
+| [1020-number-of-enclaves](https://github.com/rathorenikhil678-source/Leetcode_solutions/tree/master/1020-number-of-enclaves) |
 <!---LeetCode Topics End-->
